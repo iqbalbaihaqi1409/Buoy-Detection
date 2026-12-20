@@ -1,0 +1,12 @@
+# Recommended: Python 3.12 on Windows 10/11
+# For NVIDIA GPU acceleration, install the matching PyTorch CUDA build first
+# using the official PyTorch selector, then install this file.
+ultralytics>=8.3,<9.0
+PySide6>=6.8,<7.0
+PySide6-WebEngine>=6.8,<7.0
+opencv-python>=4.10,<5.0
+numpy>=1.26,<3.0
+torch>=2.0
+# Komunikasi Pixhawk (MAVLink)
+pymavlink>=2.4.40
+pyserial>=3.5
